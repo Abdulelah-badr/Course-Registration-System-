@@ -1,0 +1,4 @@
+api_key.txt
+*.db
+__pycache__/
+.venv/
